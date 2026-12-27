@@ -1,0 +1,25 @@
+[project]
+name = "splat-miner"
+version = "0.1.0"
+description = "Goes through years of photos and video, finds the places, and turns them into 3D Gaussian splats"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pillow", "torch", "open-clip-torch"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+splat-miner = "splat_miner.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["splat_miner"]
+
+[tool.setuptools.package-data]
+splat_miner = ["splat-look.cpp"]

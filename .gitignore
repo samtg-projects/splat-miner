@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.venv/
+splat-work/
+*.ply
+.pytest_cache/
+build/
